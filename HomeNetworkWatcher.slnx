@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HomeNetworkWatcher.App/HomeNetworkWatcher.App.csproj" />
+    <Project Path="src/HomeNetworkWatcher.Core/HomeNetworkWatcher.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HomeNetworkWatcher.Core.Tests/HomeNetworkWatcher.Core.Tests.csproj" />
+  </Folder>
+</Solution>
