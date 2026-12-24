@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="HomeNetworkWatcher.Core.Tests" />
+    <InternalsVisibleTo Include="DynamicProxyGenAssembly2" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- IEEE MA-L (OUI) registry, from the oui-data package (BSD-2-Clause), reduced to "OUI<TAB>Company" lines. -->
+    <EmbeddedResource Include="Vendors\oui.txt.gz" LogicalName="oui.txt.gz" />
+  </ItemGroup>
+</Project>
